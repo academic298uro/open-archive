@@ -11,6 +11,9 @@ This repository serves as a centralized resource hosting full-text HTML versions
   The repository currently includes:
   - **Seminal Plasma Metallomics: A New Horizon for Diagnosing and Managing Male Infertility**  
     [View Full-Text HTML](./2025/seminal-plasma-metallomics-new-horizon/)
+  - **Serum trace elements in a Japanese general population** (dataset)  
+    English-translated aggregate data from Fujita et al. (2013) on cobalt, selenium, rubidium, strontium, molybdenum, and cesium  
+    [View Dataset](https://academic298uro.github.io/open-archive/2026/serum-trace-elements-jp-general-population/)
   
   More full-text HTML articles will be added here in the future.
 
